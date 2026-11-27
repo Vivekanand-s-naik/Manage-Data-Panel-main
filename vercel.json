@@ -1,7 +1,7 @@
 {
   "version": 2,
   "buildCommand": "npm run build --prefix client",
-  "outputDirectory": "client/dist",
+  "outputDirectory": "server/public",
   "rewrites": [
     {
       "source": "/api/(.*)",

@@ -13,10 +13,6 @@ node_modules/
 .env.production.local
 *.env
 
-# Sensitive employee vehicle Excel data (keep out of public GitHub repositories)
-# Note: If deploying to Render from a private Git repository where the Excel file
-# should be bundled in the repo, remove or comment out the line below.
-server/data/*.xlsx
 
 # Logs
 logs
